@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>School Concert – Live</title>
+<meta name="claude:search" content="A simple livestream page for a school concert with an embedded YouTube live video player and a backup link to watch on YouTube. Looks like a clean, dark stage-themed viewing page. Also called a concert watch page or live event page.">
+<style>
+:root{--bg:#f6f3ee;--fg:#1d1b20;--muted:#6b6560;--accent:#b3261e;--card:#fff;--line:#e2dcd2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14121a;--fg:#f3eff8;--muted:#a49cb3;--accent:#ff6b5e;--card:#1e1b27;--line:#332e40;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14121a;--fg:#f3eff8;--muted:#a49cb3;--accent:#ff6b5e;--card:#1e1b27;--line:#332e40;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+main{max-width:960px;margin:0 auto;padding:28px 16px 40px}
+.badge{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+h1{font-size:clamp(28px,6vw,46px);margin:10px 0 6px;line-height:1.1}
+p.sub{margin:0 0 22px;color:var(--muted);font-size:18px}
+.player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.note{margin-top:18px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted)}
+.note a{color:var(--accent);font-weight:600}
+footer{margin-top:28px;text-align:center;font:13px system-ui,sans-serif;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge"><span class="dot"></span> Live Broadcast</span>
+  <h1>School Concert</h1>
+  <p class="sub">Welcome! Sit back and enjoy the show.</p>
+  <div class="player">
+    <iframe src="https://www.youtube.com/embed/Gg5L_t740dM" title="School concert livestream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <div class="note">Video not loading? <a href="https://www.youtube.com/live/Gg5L_t740dM" target="_blank" rel="noopener">Watch it directly on YouTube</a>.</div>
+  <footer>Thank you to all our performers, teachers, and families.</footer>
+</main>
+</body>
+</html>
